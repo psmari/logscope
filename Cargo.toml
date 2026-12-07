@@ -1,0 +1,22 @@
+[package]
+name = "logscope"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Summarize application log files: level counts, time range and the most frequent errors"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["log", "cli", "summary", "logs"]
+categories = ["command-line-utilities"]
+exclude = ["/.github"]
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.157"
+thiserror = "2.0.21"
+
+[dev-dependencies]
+assert_cmd = "2.2.2"
+predicates = "3.1.4"

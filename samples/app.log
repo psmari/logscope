@@ -1,0 +1,50 @@
+2026-12-06T14:03:20Z INFO  Server started on port 8080
+2026-12-06T14:03:39Z INFO  Cache warmed
+2026-12-06T14:03:51Z INFO  Request completed in 42ms
+2026-12-06T14:03:59Z INFO  User logged in
+2026-12-06T14:04:07Z TRACE Entering handler /api/orders
+2026-12-06T14:04:26Z WARN  Retrying request to payments API
+2026-12-06T14:04:43Z TRACE Entering handler /api/orders
+2026-12-06T14:04:54Z ERROR Payment provider timeout
+2026-12-06T14:05:09Z DEBUG Opening DB transaction
+2026-12-06T14:05:29Z INFO  Server started on port 8080
+2026-12-06T14:05:33Z DEBUG Parsed request body
+2026-12-06T14:05:47Z WARN  Slow query took 1200ms
+this line is garbage
+2026-12-06T14:05:58Z INFO  User logged in
+2026-12-06T14:06:14Z INFO  Cache warmed
+2026-12-06T14:06:16Z ERROR Payment provider timeout
+2026-12-06T14:06:19Z WARN  Memory usage above 80%
+2026-12-06T14:06:38Z INFO  Request completed in 42ms
+2026-12-06T14:06:49Z WARN  Memory usage above 80%
+2026-12-06T14:07:01Z INFO  Scheduled job finished
+2026-12-06T14:07:17Z WARN  Memory usage above 80%
+2026-12-06T14:07:32Z ERROR Database connection failed
+2026-12-06T14:07:35Z DEBUG Opening DB transaction
+2026-12-06T14:07:51Z ERROR Payment provider timeout
+2026-12-06T14:07:54Z ERROR Database connection failed
+2026-12-06 14:10 ERROR wrong timestamp format
+2026-12-06T14:08:04Z WARN  Memory usage above 80%
+2026-12-06T14:08:23Z INFO  Cache warmed
+2026-12-06T14:08:33Z INFO  Cache warmed
+2026-12-06T14:08:45Z INFO  Server started on port 8080
+2026-12-06T14:09:00Z ERROR Database connection failed
+2026-12-06T14:09:06Z DEBUG Parsed request body
+2026-12-06T14:09:10Z INFO  Cache warmed
+2026-12-06T14:09:12Z INFO  User logged in
+2026-12-06T14:09:22Z TRACE Entering handler /api/orders
+2026-12-06T14:09:30Z ERROR Database connection failed
+2026-12-06T14:09:43Z INFO  Cache warmed
+2026-12-06T14:09:46Z DEBUG Cache hit for key user:42
+2026-12-06T14:12:00Z FATAL unknown level
+2026-12-06T14:10:01Z INFO  Cache warmed
+2026-12-06T14:10:19Z INFO  Request completed in 42ms
+2026-12-06T14:10:24Z INFO  Cache warmed
+2026-12-06T14:10:42Z WARN  Retrying request to payments API
+2026-12-06T14:10:56Z ERROR Database connection failed
+2026-12-06T14:11:09Z DEBUG Cache hit for key user:42
+2026-12-06T14:11:14Z INFO  Server started on port 8080
+2026-12-06T14:11:20Z ERROR Database connection failed
+2026-12-06T14:11:28Z ERROR Payment provider timeout
+2026-12-06T14:11:36Z INFO  Server started on port 8080
+2026-12-06T14:11:52Z INFO  Scheduled job finished
