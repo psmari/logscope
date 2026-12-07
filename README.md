@@ -1,4 +1,4 @@
-# logscope
+# Log Scope
 
 A small, fast command-line tool that summarizes application log files: how many
 entries there are per level, the time range they cover, and which error
